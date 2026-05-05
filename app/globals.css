@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Fredoka", "Comfortaa", system-ui, sans-serif;
+  --font-body: "Nunito", system-ui, sans-serif;
+}
+
+html,
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: var(--font-body);
+  color: #1f2937;
+  background: #fafaf7;
+}
+
+button {
+  font-family: var(--font-display);
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f4f4f0;
+}
+::-webkit-scrollbar-thumb {
+  background: #d4d4d0;
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a3a3a3;
+}
+
+/* Pre-defined gradient backgrounds */
+.bg-cloudy {
+  background-image:
+    radial-gradient(ellipse at top, rgba(255, 255, 255, 0.9), transparent 60%),
+    radial-gradient(ellipse at bottom, rgba(255, 248, 225, 0.6), transparent 60%);
+}
+
+/* Disable text selection for game areas */
+.no-select {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Subtle paper texture */
+.paper-texture {
+  background-image:
+    radial-gradient(circle at 25% 25%, rgba(0, 0, 0, 0.015) 1px, transparent 1px),
+    radial-gradient(circle at 75% 75%, rgba(0, 0, 0, 0.015) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
